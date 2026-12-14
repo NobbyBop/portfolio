@@ -1,4 +1,4 @@
 # Portfolio
 My personal and professional portfolio.
-- https://nicholasmirigliani.com
+- https://nickmirig.com
 - Built with React, etc.
